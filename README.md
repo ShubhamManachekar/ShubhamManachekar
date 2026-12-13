@@ -1,40 +1,38 @@
-# Hi there! 👋 I'm Shubham S Manachekar
+# Hi, I'm Shubham S Manachekar 👋
 
-I'm a B.Tech student studying Electronics and Computer Science at Shah & Anchor Kutchhi Engineering College, Mumbai. Welcome to my GitHub profile!
+I build business software for Indian distribution companies: tools that take orders, talk to Tally, and turn sales data into reports people use every day.
 
-## About Me
+## What I'm building
 
-- 🔭 I’m currently working on honing my skills in cloud computing and front-end development.
-- 🌱 I’m currently learning about AI/ML applications and their integration into real-world projects.
-- 📫 How to reach me: [Email](mailto:Shubhamkingmanachekar.com), [LinkedIn](https://www.linkedin.com/in/shubham-manachekar), 
+**Daftar**, a small suite of desks for a distribution business, with one sign-in:
 
-## Technologies and Tools
+- **Daftar**: the home page. People sign in once and open each desk from it; it installs and updates the desks, with backups and an automatic way back.
+- **PO Desk**: purchase orders from customers, pricing with schemes and discounts, approvals, sales orders sent to Tally, delivery challans, invoice matching, and what each customer owes.
+- **Reports Desk**: sales, outlet and field reports, dashboards and a field app, built on DuckDB.
 
-- Cloud Computing (AWS, Azure)
-- Front-end Development (HTML, CSS, Bootstrap)
-- Python Programming
-- Machine Learning and AI
+Stack: Next.js and TypeScript, Python with FastAPI and DuckDB, PostgreSQL, Tally XML integration, Windows deployment.
 
-## Fun Fact
+## Technologies
 
-- Fun Fact: When I'm not coding, you can often find me competing in esports tournaments with my friends!
+- TypeScript, React, Next.js
+- Python, FastAPI, DuckDB, pandas
+- PostgreSQL
+- Tally ERP integration (XML over HTTP)
+- AI/ML and LLM tooling, including Claude
+- Cloud (AWS, Azure)
 
-## Projects
+## Public projects
 
-### [AI-Powered Chatbot](https://github.com/ShubhamManachekar/Chatbot-using-NLTK-and-DeepLearning--College--enquiry)
+- [Multi_Engine_OCR](https://github.com/ShubhamManachekar/Multi_Engine_OCR): text extraction with several OCR engines (Python)
+- [GeoSupply](https://github.com/ShubhamManachekar/GeoSupply) (Python)
+- [breathe-brand-experience](https://github.com/ShubhamManachekar/breathe-brand-experience) (TypeScript)
+- [AI chatbot for college enquiries](https://github.com/ShubhamManachekar/Chatbot-using-NLTK-and-DeepLearning--College--enquiry): NLTK and deep learning
 
-Building an intelligent chatbot using AI/ML techniques to provide information and assistance.
+## Stats
 
-## GitHub Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ShubhamManachekar&show_icons=true&theme=radical)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamManachekar&layout=compact&theme=radical)
 
-![Shubham S Manachekar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ShubhamManachekar&show_icons=true&theme=radical)
+## Connect
 
-## Top Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamManachekar&layout=compact&theme=radical)
-
-## Let's Connect
-
-Feel free to connect with me on my social media platforms:
-
-- [LinkedIn](shubham-manachekare)
+[LinkedIn](https://www.linkedin.com/in/shubham-manachekar)
